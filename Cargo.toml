@@ -1,0 +1,11 @@
+[package]
+name = "blockoverlay"
+version = "4.0.3"
+edition = "2024"
+publish = false
+
+[dependencies]
+horizon-mod-api = { path = "../../../../crates/horizon-mod-api" }
+
+[workspace]
+exclude = [".horizon"]

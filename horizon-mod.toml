@@ -1,0 +1,14 @@
+id = "blockoverlay"
+name = "方块描边"
+version = "4.0.3"
+description = "方块描边（Block Overlay 4.0.3 NCLR 移植）：给准星指着的方块画描边或覆盖，颜色、粗细、模式可调。右 Ctrl 打开功能菜单。"
+authors = ["Aycy", "NCLR port"]
+license = "MIT"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+wasm_memory_mib = 64
+
+[wasm]
+sha512 = "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
